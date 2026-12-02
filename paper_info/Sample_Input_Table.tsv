@@ -16,10 +16,10 @@ GT (Ground Truth)	ASMS_U1_1ug_DDA	combined_filtered_peptides.fasta (GT)	"PRIDE, 
 GT (Ground Truth)	ASMS_U2_1ug_DDA	combined_filtered_peptides.fasta (GT)	"PRIDE, Zenodo"	PXD054415	15392474
 GT (Ground Truth)	ASMS_U3_1ug_DDA	combined_filtered_peptides.fasta (GT)	"PRIDE, Zenodo"	PXD054415	15392474
 GT (Ground Truth)	ASMS_U4_1ug_DDA	combined_filtered_peptides.fasta (GT)	"PRIDE, Zenodo"	PXD054415	15392474
-MF2	OSU_D2_FASP_Elite_02262014_01	combined_filtered_peptides.fasta (MF2)	PRIDE	PXD007587	PXD067277
-MF2	OSU_D2_FASP_Elite_02262014_04	combined_filtered_peptides.fasta (MF2)	PRIDE	PXD007587	PXD067277
-MF2	OSU_D2_FASP_Elite_02262014_08	combined_filtered_peptides.fasta (MF2)	PRIDE	PXD007587	PXD067277
-MF2	OSU_D2_FASP_Elite_02262014_11	combined_filtered_peptides.fasta (MF2)	PRIDE	PXD007587	PXD067277
+Marine 2	OSU_D2_FASP_Elite_02262014_01	combined_filtered_peptides.fasta (Marine 2)	PRIDE	PXD007587	PXD067277
+Marine 2	OSU_D2_FASP_Elite_02262014_04	combined_filtered_peptides.fasta (Marine 2)	PRIDE	PXD007587	PXD067277
+Marine 2	OSU_D2_FASP_Elite_02262014_08	combined_filtered_peptides.fasta (Marine 2)	PRIDE	PXD007587	PXD067277
+Marine 2	OSU_D2_FASP_Elite_02262014_11	combined_filtered_peptides.fasta (Marine 2)	PRIDE	PXD007587	PXD067277
 Mock 2	P2_run3_1mM	combined_filtered_peptides.fasta (Mock2)	PRIDE	PXD006118	PXD067277
 Mock 2	P2_run3_2000mM	combined_filtered_peptides.fasta (Mock2)	PRIDE	PXD006118	PXD067277
 Mock 2	P2_run3_200mM	combined_filtered_peptides.fasta (Mock2)	PRIDE	PXD006118	PXD067277
