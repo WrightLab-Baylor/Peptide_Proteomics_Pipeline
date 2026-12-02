@@ -1,15 +1,19 @@
+# This file covers repository Python scripts and its CD-HIT dependency;
+# upstream MS-GF+, ThermoRawFileParser, PHRP and MASIC require separate setup.
 name: proteomics-fdr-tools
 channels:
   - conda-forge
   - bioconda
+  - nodefaults
 dependencies:
-  - python=3.10
-  - numpy
-  - pandas
-  - matplotlib
-  - seaborn
-  - scipy
-  - biopython
-  - tqdm
-  - cd-hit
+  - python=3.10.20
+  - cd-hit=4.8.1
   - pip
+  - pip:
+      - numpy==1.26.4
+      - pandas==2.3.3
+      - scipy==1.15.2
+      - matplotlib==3.9.0
+      - seaborn==0.13.2
+      - biopython==1.87
+      - tqdm==4.66.1
