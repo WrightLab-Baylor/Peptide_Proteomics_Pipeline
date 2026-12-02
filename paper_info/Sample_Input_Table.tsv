@@ -1,14 +1,26 @@
-Condition	Sample	Peptide_FASTA	Repository	Accession 1	Accession 2
+Condition	Sample	Peptide_FASTA	Repository	.raw File Accession	FASTA File Accession
 Human Fecal	FECAL_GBL1.raw	Fecal_peptide.fasta	"MassIVE, Zenodo"	MSV000098948	24542228
 Human Fecal	FECAL_GBL2.raw	Fecal_peptide.fasta	"MassIVE, Zenodo"	MSV000098948	24542228
 Human Fecal	FECAL_GBL3.raw	Fecal_peptide.fasta	"MassIVE, Zenodo"	MSV000098948	24542228
 Human Fecal	FECAL_GBL4.raw	Fecal_peptide.fasta	"MassIVE, Zenodo"	MSV000098948	24542228
-Ocean	2022_01_13_HAB_timeseries_DDA_45_17_01.raw	full_metagenome_DB_peptide.fasta	"PRIDE, N/A"	PXD052873	N/A
-Ocean	2022_01_13_HAB_timeseries_DDA_46_20_09.raw	full_metagenome_DB_peptide.fasta	"PRIDE, N/A"	PXD052873	N/A
-Ocean	2022_01_13_HAB_timeseries_DDA_47_18_01.raw	full_metagenome_DB_peptide.fasta	"PRIDE, N/A"	PXD052873	N/A
-Ocean	2022_01_13_HAB_timeseries_DDA_48_21_17.raw	full_metagenome_DB_peptide.fasta	"PRIDE, N/A"	PXD052873	N/A
+Ocean	2022_01_13_HAB_timeseries_DDA_45_17_01.raw	full_metagenome_DB_peptide.fasta	"PRIDE, N/A"	PXD052873	PXD052873
+Ocean	2022_01_13_HAB_timeseries_DDA_46_20_09.raw	full_metagenome_DB_peptide.fasta	"PRIDE, N/A"	PXD052873	PXD052873
+Ocean	2022_01_13_HAB_timeseries_DDA_47_18_01.raw	full_metagenome_DB_peptide.fasta	"PRIDE, N/A"	PXD052873	PXD052873
+Ocean	2022_01_13_HAB_timeseries_DDA_48_21_17.raw	full_metagenome_DB_peptide.fasta	"PRIDE, N/A"	PXD052873	PXD052873
 Soil	OSU_1_day1_p_CT_1_QE_RR_17July19_Rage_Rep-19-05-02b.raw	combined_CT_noCT_MetaGdatabase_peptide.fasta	"PRIDE, Zenodo"	PXD019911	4578501
 Soil	OSU_1_day3_p_37_QE_RR_17July19_Rage_Rep-19-05-02b.raw	combined_CT_noCT_MetaGdatabase_peptide.fasta	"PRIDE, Zenodo"	PXD019911	4578501
 Soil	OSU_1_day7_p_49_QE_RR_17July19_Rage_Rep-19-05-02b.raw	combined_CT_noCT_MetaGdatabase_peptide.fasta	"PRIDE, Zenodo"	PXD019911	4578501
 Soil	OSU_1_day10_p_CT_13_QE_RR_17July19_Rage_Rep-19-05-02b.raw	combined_CT_noCT_MetaGdatabase_peptide.fasta	"PRIDE, Zenodo"	PXD019911	4578501
-E. coli K12 reference database	N/A	N/A	UniProt	UP000000625	N/A
+E. coli K12 reference database	N/A	N/A	UniProt	N/A	UP000000625
+GT (Ground Truth)	ASMS_U1_1ug_DDA	combined_filtered_peptides.fasta (GT)	"PRIDE, Zenodo"	PXD054415	15392474
+GT (Ground Truth)	ASMS_U2_1ug_DDA	combined_filtered_peptides.fasta (GT)	"PRIDE, Zenodo"	PXD054415	15392474
+GT (Ground Truth)	ASMS_U3_1ug_DDA	combined_filtered_peptides.fasta (GT)	"PRIDE, Zenodo"	PXD054415	15392474
+GT (Ground Truth)	ASMS_U4_1ug_DDA	combined_filtered_peptides.fasta (GT)	"PRIDE, Zenodo"	PXD054415	15392474
+MF2	OSU_D2_FASP_Elite_02262014_01	combined_filtered_peptides.fasta (MF2)	PRIDE	PXD007587	PXD067277
+MF2	OSU_D2_FASP_Elite_02262014_04	combined_filtered_peptides.fasta (MF2)	PRIDE	PXD007587	PXD067277
+MF2	OSU_D2_FASP_Elite_02262014_08	combined_filtered_peptides.fasta (MF2)	PRIDE	PXD007587	PXD067277
+MF2	OSU_D2_FASP_Elite_02262014_11	combined_filtered_peptides.fasta (MF2)	PRIDE	PXD007587	PXD067277
+Mock 2	P2_run3_1mM	combined_filtered_peptides.fasta (Mock2)	PRIDE	PXD006118	PXD067277
+Mock 2	P2_run3_2000mM	combined_filtered_peptides.fasta (Mock2)	PRIDE	PXD006118	PXD067277
+Mock 2	P2_run3_200mM	combined_filtered_peptides.fasta (Mock2)	PRIDE	PXD006118	PXD067277
+Mock 2	P2_run3_20mM	combined_filtered_peptides.fasta (Mock2)	PRIDE	PXD006118	PXD067277
